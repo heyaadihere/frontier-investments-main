@@ -745,8 +745,6 @@ def generate_nav_tracker_data(amc_filter: str, category_filter: str = "all"):
 
 def calculate_sip_returns(monthly_amount: float, start_date: str, scheme_returns: float = 12.0):
     """Calculate SIP returns for a given scheme"""
-    from datetime import datetime
-    
     try:
         start = datetime.strptime(start_date, "%Y-%m-%d")
         today = datetime.now()
@@ -785,8 +783,6 @@ def calculate_sip_returns(monthly_amount: float, start_date: str, scheme_returns
 
 def calculate_swp_analysis(initial_investment: float, investment_date: str, withdrawal_percent: float, withdrawal_start_date: str, scheme_returns: float = 10.0):
     """Calculate SWP analysis"""
-    from datetime import datetime
-    
     try:
         invest_date = datetime.strptime(investment_date, "%Y-%m-%d")
         withdraw_start = datetime.strptime(withdrawal_start_date, "%Y-%m-%d")

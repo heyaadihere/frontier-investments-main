@@ -64,17 +64,15 @@ const HeroSection = () => {
             </div>
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight">
-              Conscious Wealth
+              The Art of Thoughtful
               <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-white/90 to-white/70">
-                Planning
+                Investing
               </span>
             </h1>
 
             <p className="text-lg lg:text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
-              Frontier Investments helps you build wealth strategically,
-              simplifying your finances and easing your worries. From strategy
-              to execution, we make your investment journey seamless.
+              Bringing clarity, structure and purpose to every investment decision.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
