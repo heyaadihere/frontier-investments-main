@@ -40,6 +40,9 @@ import InteractiveHousePlanner from "./pages/calculators/InteractiveHousePlanner
 import InteractiveEmergencyFund from "./pages/calculators/InteractiveEmergencyFund";
 import PortfolioForecastingPage from "./pages/calculators/PortfolioForecastingPage";
 import PortfolioUploadPage from "./pages/PortfolioUploadPage";
+import DisclaimerPage from "./pages/DisclaimerPage";
+import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
+import TermsOfServicePage from "./pages/TermsOfServicePage";
 
 function App() {
   return (
@@ -80,6 +83,9 @@ function App() {
           <Route path="/calculators/house" element={<InteractiveHousePlanner />} />
           <Route path="/calculators/portfolio-forecast" element={<PortfolioForecastingPage />} />
           <Route path="/portfolio-upload" element={<PortfolioUploadPage />} />
+          <Route path="/disclaimer" element={<DisclaimerPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="/terms-of-service" element={<TermsOfServicePage />} />
         </Routes>
       </BrowserRouter>
     </div>

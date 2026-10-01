@@ -47,21 +47,15 @@ const Footer = () => {
     ],
     resources: [
       { name: 'Calculators', path: '/calculators' },
-      { name: 'Scheme Research', path: '/scheme-performance' },
-      { name: 'NAV Tracker', path: '/nav-tracker' },
-      { name: 'Risk Metrics', path: '/risk-metrics' },
     ],
     company: [
       { name: 'About Us', path: '/team' },
-      { name: 'Our Team', path: '/team' },
-      { name: 'Careers', path: '/contact' },
       { name: 'Contact', path: '/contact' },
     ],
     legal: [
-      { name: 'Privacy Policy', path: '/contact' },
-      { name: 'Terms of Service', path: '/contact' },
-      { name: 'Disclaimer', path: '/contact' },
-      { name: 'Grievance', path: '/contact' },
+      { name: 'Privacy Policy', path: '/privacy-policy' },
+      { name: 'Terms of Service', path: '/terms-of-service' },
+      { name: 'Disclaimer', path: '/disclaimer' },
     ],
   };
 
