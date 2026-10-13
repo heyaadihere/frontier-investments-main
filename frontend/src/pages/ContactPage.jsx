@@ -154,7 +154,7 @@ const ContactPage = () => {
                       className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-black/10 focus:border-black transition-all duration-300 disabled:bg-gray-100 disabled:cursor-not-allowed"
                     >
                       <option value="">Select a service</option>
-                      <option value="wealth-builder">Wealth Builder</option>
+                      <option value="wealth-builder">Specialised Investment Services</option>
                       <option value="goal-planner">Goal Planner</option>
                       <option value="insurance">Insurance Plans</option>
                       <option value="retirement">Retirement Goals</option>

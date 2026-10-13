@@ -98,3 +98,9 @@ Build a website for Frontier Investments (frontierinvestments.co) that:
 ## Test Reports
 - `/app/test_reports/iteration_1.json` - Initial test report (100% pass)
 - `/app/test_reports/iteration_2.json` - Portfolio upload + CTA updates (100% pass, 11/11 backend + all frontend)
+
+## Oct 2026 – Client changes (doc "Changes on the Website - 02 Oct 2026")
+- Removed SEBI-registered claim; now "not a SEBI registered entity, AMFI certified Mutual Fund Distributors (ARN-92591)" on About Us, Disclaimer, Terms. Badges -> "AMFI Certified MFD".
+- Removed all "Wealth Management" wording site-wide.
+- Process steps: 02 Asset Allocation Alignment, 03 Portfolio Mapping (new description).
+- Home card Wealth Builder -> Corpus Builder (new description); menu/footer/contact/page badge -> "Specialised Investment Services"; /wealth-builder heading updated, "capital-building framework".

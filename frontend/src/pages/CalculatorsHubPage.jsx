@@ -150,7 +150,7 @@ const CalculatorsHubPage = () => {
             >
               <h3 className="text-2xl font-bold text-white mb-3">Financial Planning Tools</h3>
               <p className="text-white/70 mb-4">
-                Advanced tools for retirement planning, portfolio analysis, and wealth management strategies.
+                Advanced tools for retirement planning, portfolio analysis, and long-term investment strategies.
               </p>
               <div className="flex items-center text-blue-400">
                 <span>Explore Financial Tools</span>

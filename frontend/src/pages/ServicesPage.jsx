@@ -35,7 +35,7 @@ const ServicesPage = () => {
         'Regular portfolio rebalancing',
         'Dedicated relationship manager'
       ],
-      details: 'Our Wealth Builder program is designed for individuals who want to create long-term wealth through disciplined investing. We analyze your financial situation, risk tolerance, and goals to create a customized portfolio.'
+      details: 'Our Corpus Builder program is designed for individuals who want to create long-term wealth through disciplined investing. We analyze your financial situation, risk tolerance, and goals to create a customized portfolio.'
     },
     {
       ...services[1],

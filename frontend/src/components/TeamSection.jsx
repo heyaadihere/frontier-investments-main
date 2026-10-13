@@ -121,7 +121,7 @@ const TeamSection = () => {
             </div>
             <div>
               <p className="text-white text-xl lg:text-2xl leading-relaxed mb-6">
-                "Traditional wealth management is broken & you need a better way to manage your money.
+                "Traditional investing is broken & you need a better way to manage your money.
                 Using unbiased data driven decisions, we ensure your investment journey is successful
                 so you can focus on what matters most to you."
               </p>

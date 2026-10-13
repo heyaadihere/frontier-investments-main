@@ -38,7 +38,7 @@ const Footer = () => {
 
   const footerLinks = {
     services: [
-      { name: 'Wealth Builder', path: '/wealth-builder' },
+      { name: 'Specialised Investment Services', path: '/wealth-builder' },
       { name: 'Goal Planner', path: '/goal-planner' },
       { name: 'Insurance Plans', path: '/insurance' },
       { name: 'Retirement Goals', path: '/retirement' },
@@ -236,7 +236,7 @@ const Footer = () => {
             <div className="flex items-center gap-4">
               <div className="flex items-center gap-2 px-4 py-2 bg-white/5 rounded-full">
                 <Shield size={16} className="text-emerald-500" />
-                <span className="text-white/60 text-xs">AMFI Registered</span>
+                <span className="text-white/60 text-xs">AMFI Certified MFD</span>
               </div>
               <span className="text-white/40 text-xs">ARN-92591</span>
             </div>

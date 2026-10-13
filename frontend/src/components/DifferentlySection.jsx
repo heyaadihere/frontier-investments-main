@@ -55,7 +55,7 @@ const DifferentlySection = () => {
             </span>
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto text-lg">
-            Traditional wealth management is broken. You need a better way to manage your money.
+            Traditional investing is broken. You need a better way to manage your money.
           </p>
         </div>
 

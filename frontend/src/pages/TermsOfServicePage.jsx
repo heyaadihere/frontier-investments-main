@@ -24,7 +24,7 @@ export default function TermsOfServicePage() {
             </Section>
 
             <Section title="Nature of Services">
-              Frontier Investments is an AMFI-registered mutual fund distributor (ARN-92591). The content on this Website is intended for informational and educational purposes only and should not be construed as personalised investment advice. All investment decisions should be made after consulting with a qualified financial advisor and considering your individual financial circumstances, risk tolerance and investment objectives.
+              Frontier Investments is not a SEBI registered entity. We are AMFI certified Mutual Fund Distributors (ARN-92591). The content on this Website is intended for informational and educational purposes only and should not be construed as personalised investment advice. All investment decisions should be made after consulting with a qualified financial advisor and considering your individual financial circumstances, risk tolerance and investment objectives.
             </Section>
 
             <Section title="No Guarantee of Returns">

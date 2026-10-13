@@ -64,7 +64,7 @@ export const investmentProcess = [
   {
     id: 2,
     step: "02",
-    title: "Asset Allocation Strategy",
+    title: "Asset Allocation Alignment",
     description: "Aligns customer insights with macro trends and risk profile for diversified allocation across asset classes.",
     frontierApproach: "Data-driven allocation optimized for your goals with regular rebalancing",
     traditionalApproach: "One-size-fits-all allocation templates"
@@ -72,8 +72,8 @@ export const investmentProcess = [
   {
     id: 3,
     step: "03",
-    title: "Investment Strategy",
-    description: "Leverages valuation metrics, category analysis, and market conditions to implement tactical decisions.",
+    title: "Portfolio Mapping",
+    description: "Fund category evaluation, fund selection framework and how Frontier can help you.",
     frontierApproach: "Active monitoring with timely tactical adjustments based on market conditions",
     traditionalApproach: "Set-and-forget approach with rare reviews"
   },
@@ -90,8 +90,8 @@ export const investmentProcess = [
 export const services = [
   {
     id: 1,
-    title: "Wealth Builder",
-    description: "Build long-term wealth through strategic investment planning tailored to your risk profile and financial goals.",
+    title: "Corpus Builder",
+    description: "Build long-term prosperity through strategies aligned with your goals & risk profile.",
     icon: "TrendingUp",
     color: "from-emerald-500 to-teal-500",
     link: "/wealth-builder",
@@ -101,7 +101,7 @@ export const services = [
       "Regular portfolio rebalancing",
       "Dedicated relationship manager"
     ],
-    details: "Our Wealth Builder program is designed for HNIs and entrepreneurs who want to create long-term wealth through disciplined investing. We analyze your financial situation, risk tolerance, and goals to create a customized portfolio. Without a long-term plan, your wealth may not last as long as you expect."
+    details: "Our Corpus Builder program is designed for HNIs and entrepreneurs who want to create long-term wealth through disciplined investing. We analyze your financial situation, risk tolerance, and goals to create a customized portfolio. Without a long-term plan, your wealth may not last as long as you expect."
   },
   {
     id: 2,
@@ -230,7 +230,7 @@ export const team = [
     id: 1,
     name: "Vikram Raghavan",
     role: "Founder & CEO",
-    description: "20+ years in wealth management",
+    description: "20+ years in mutual fund distribution",
     image: "https://images.unsplash.com/photo-1637589274892-9bc2d5200eab?w=400&h=400&fit=crop&crop=face"
   },
   {
@@ -395,7 +395,7 @@ export const stats = [
 ];
 
 export const wealthBuilderContent = {
-  title: "Why Wealth Management Matters for HNIs & Entrepreneurs",
+  title: "Why Specialised Investment Services Matters for HNIs & Entrepreneurs",
   intro: "Despite building impressive businesses and accumulating significant wealth, many affluent families and high-net-worth individuals struggle to preserve and grow that wealth across generations. The challenge isn't capability—it's often time, bandwidth, and structure.",
   sections: [
     {

@@ -91,11 +91,11 @@ const WealthBuilderPage = () => {
             <div>
               <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/5 rounded-full border border-white/10 mb-6">
                 <TrendingDown className="w-4 h-4 text-emerald-400" />
-                <span className="text-white/60 text-sm">Wealth Builder</span>
+                <span className="text-white/60 text-sm">Specialised Investment Services</span>
               </div>
 
               <h1 className="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-                Why Wealth Management Matters for HNIs & Entrepreneurs
+                Why Specialised Investment Services Matters for HNIs & Entrepreneurs
               </h1>
 
               <p className="text-lg text-white/60 leading-relaxed mb-8">
@@ -103,7 +103,7 @@ const WealthBuilderPage = () => {
               </p>
 
               <p className="text-white/80 mb-8">
-                At <span className="text-emerald-400 font-semibold">Frontier Investments</span>, we help you move beyond scattered strategies and "next big thing" investing. Our integrated wealth-building framework is designed to help you sustain, grow, and protect your wealth—without chasing volatility.
+                At <span className="text-emerald-400 font-semibold">Frontier Investments</span>, we help you move beyond scattered strategies and "next big thing" investing. Our integrated capital-building framework is designed to help you sustain, grow, and protect your wealth—without chasing volatility.
               </p>
 
               <Link
@@ -208,7 +208,7 @@ const WealthBuilderPage = () => {
             Ready to build lasting wealth?
           </h2>
           <p className="text-gray-500 mb-10">
-            Schedule a free consultation with our wealth management experts
+            Schedule a free consultation with our investment experts
           </p>
           <Link
             to="/contact"

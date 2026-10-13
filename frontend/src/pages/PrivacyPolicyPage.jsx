@@ -24,15 +24,15 @@ export default function PrivacyPolicyPage() {
             </Section>
 
             <Section title="Information We Collect">
-              We may collect the following types of information: your name, email address, phone number and other contact details provided through our contact forms or portfolio upload feature; financial information you voluntarily share for the purpose of receiving investment advisory services; technical information such as browser type, IP address and website usage data collected through standard web technologies; and any documents or files you upload through our Portfolio Review service.
+              We may collect the following types of information: your name, email address, phone number and other contact details provided through our contact forms or portfolio upload feature; financial information you voluntarily share for the purpose of receiving mutual fund distribution services; technical information such as browser type, IP address and website usage data collected through standard web technologies; and any documents or files you upload through our Portfolio Review service.
             </Section>
 
             <Section title="How We Use Your Information">
-              The information we collect is used to provide and improve our investment advisory services; respond to your enquiries and communicate with you; analyse and review portfolios submitted through our Portfolio Review feature; comply with legal and regulatory obligations as mandated by SEBI, AMFI and other regulatory bodies; and send relevant updates about our services, only with your consent.
+              The information we collect is used to provide and improve our mutual fund distribution services; respond to your enquiries and communicate with you; analyse and review portfolios submitted through our Portfolio Review feature; comply with legal and regulatory obligations as mandated by SEBI, AMFI and other regulatory bodies; and send relevant updates about our services, only with your consent.
             </Section>
 
             <Section title="Data Protection and Security">
-              We implement appropriate technical and organisational measures to safeguard your personal and financial data against unauthorised access, alteration, disclosure or destruction. All documents uploaded through our website are stored securely and are accessible only to authorised members of our advisory team. We do not sell, rent or trade your personal information to any third party.
+              We implement appropriate technical and organisational measures to safeguard your personal and financial data against unauthorised access, alteration, disclosure or destruction. All documents uploaded through our website are stored securely and are accessible only to authorised members of our team. We do not sell, rent or trade your personal information to any third party.
             </Section>
 
             <Section title="Third-Party Sharing">

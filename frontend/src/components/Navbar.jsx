@@ -18,7 +18,7 @@ const Navbar = () => {
 
   const menuStructure = {
     services: [
-      { name: 'Wealth Builder', path: '/wealth-builder' },
+      { name: 'Specialised Investment Services', path: '/wealth-builder' },
       { name: 'Goal Planner', path: '/goal-planner' },
       { name: 'Insurance Plans', path: '/insurance' },
       { name: 'Retirement Goals', path: '/retirement' },

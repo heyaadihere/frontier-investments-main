@@ -25,9 +25,9 @@ const TeamPage = () => {
               </span>
             </h1>
             <p className="text-lg text-white/60 leading-relaxed">
-              Frontier Investments is a SEBI-registered investment advisory firm dedicated to helping
+              Frontier Investments is an AMFI certified Mutual Fund Distributor (ARN-92591) dedicated to helping
               individuals and families make informed, confident investment decisions. With over two decades
-              of experience in wealth management, we combine deep market expertise with a client-first approach.
+              of experience in the mutual fund industry, we combine deep market expertise with a client-first approach.
             </p>
           </div>
         </div>
@@ -39,12 +39,12 @@ const TeamPage = () => {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
               <span className="text-emerald-600 text-sm font-medium uppercase tracking-widest mb-3 block">Our Story</span>
-              <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">A Legacy of Thoughtful Wealth Management</h2>
+              <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">A Legacy of Thoughtful Investing</h2>
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
                   Founded with a simple belief — that every investor deserves honest, transparent and
                   professional guidance — Frontier Investments has grown into a trusted name in the Indian
-                  wealth management landscape. We began our journey by serving a handful of families and
+                  mutual fund distribution landscape. We began our journey by serving a handful of families and
                   today, we are proud to guide over 1000 clients across India and abroad.
                 </p>
                 <p>
