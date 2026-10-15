@@ -104,3 +104,4 @@ Build a website for Frontier Investments (frontierinvestments.co) that:
 - Removed all "Wealth Management" wording site-wide.
 - Process steps: 02 Asset Allocation Alignment, 03 Portfolio Mapping (new description).
 - Home card Wealth Builder -> Corpus Builder (new description); menu/footer/contact/page badge -> "Specialised Investment Services"; /wealth-builder heading updated, "capital-building framework".
+- Menus reordered/renamed (Oct 2026): Services = Specialised Investment Services, Goal Planning, Retirement Planning, Insurance Plans, Tax Optimization, NRI Connect. Calculators = Goal Planner, Retirement Planner (/calculators/financial-planning), Crorepati, Emergency Fund Builder, SIP vs EMI, Portfolio Forecasting.

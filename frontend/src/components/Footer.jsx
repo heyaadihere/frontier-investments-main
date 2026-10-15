@@ -39,9 +39,9 @@ const Footer = () => {
   const footerLinks = {
     services: [
       { name: 'Specialised Investment Services', path: '/wealth-builder' },
-      { name: 'Goal Planner', path: '/goal-planner' },
+      { name: 'Goal Planning', path: '/goal-planner' },
+      { name: 'Retirement Planning', path: '/retirement' },
       { name: 'Insurance Plans', path: '/insurance' },
-      { name: 'Retirement Goals', path: '/retirement' },
       { name: 'Tax Optimization', path: '/tax-optimization' },
       { name: 'NRI Connect', path: '/nri' },
     ],

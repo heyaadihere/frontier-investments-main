@@ -62,7 +62,7 @@ const GoalPlannerPage = () => {
     },
     {
       icon: AlertTriangle,
-      title: "Emergency Planning",
+      title: "Emergency Fund Builder",
       color: "from-orange-500 to-red-500",
       features: ["Fund Size: Set 6–12 months of expenses", "Access: Keep liquidity high and risk low", "Peace of Mind: Be prepared for any surprise"],
       link: "/calculators"

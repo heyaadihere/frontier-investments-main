@@ -16,7 +16,7 @@ const EmergencyPlanningPage = () => {
               <AlertCircle className="w-8 h-8 text-white" />
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-              Emergency Fund Calculator
+              Emergency Fund Builder
             </h1>
             <p className="text-lg text-white/70 max-w-3xl mx-auto">
               Calculate how much emergency fund you need to secure your family against unexpected financial shocks.

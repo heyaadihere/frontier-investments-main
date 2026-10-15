@@ -19,19 +19,19 @@ const Navbar = () => {
   const menuStructure = {
     services: [
       { name: 'Specialised Investment Services', path: '/wealth-builder' },
-      { name: 'Goal Planner', path: '/goal-planner' },
+      { name: 'Goal Planning', path: '/goal-planner' },
+      { name: 'Retirement Planning', path: '/retirement' },
       { name: 'Insurance Plans', path: '/insurance' },
-      { name: 'Retirement Goals', path: '/retirement' },
       { name: 'Tax Optimization', path: '/tax-optimization' },
       { name: 'NRI Connect', path: '/nri' },
     ],
     calculators: [
-      { name: 'Goal Planning', path: '/calculators/goal-planning' },
-      { name: 'Financial Planning', path: '/calculators/financial-planning' },
-      { name: 'Portfolio Forecasting', path: '/calculators/portfolio-forecast' },
+      { name: 'Goal Planner', path: '/calculators/goal-planning' },
+      { name: 'Retirement Planner', path: '/calculators/financial-planning' },
       { name: 'Crorepati Calculator', path: '/calculators/crorepati' },
+      { name: 'Emergency Fund Builder', path: '/calculators/emergency' },
       { name: 'SIP vs EMI', path: '/calculators/sip-emi' },
-      { name: 'Emergency Planning', path: '/calculators/emergency' },
+      { name: 'Portfolio Forecasting', path: '/calculators/portfolio-forecast' },
     ],
   };
 
@@ -80,7 +80,7 @@ const Navbar = () => {
                 </Link>
                 
                 <div
-                  className={`absolute top-full left-0 mt-2 w-56 bg-black/95 backdrop-blur-xl rounded-xl border border-white/10 shadow-2xl overflow-hidden transition-all duration-300 ${
+                  className={`absolute top-full left-0 mt-2 w-64 bg-black/95 backdrop-blur-xl rounded-xl border border-white/10 shadow-2xl overflow-hidden transition-all duration-300 ${
                     activeDropdown === link.dropdownKey ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'
                   }`}
                 >

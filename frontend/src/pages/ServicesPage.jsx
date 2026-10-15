@@ -65,7 +65,7 @@ const ServicesPage = () => {
         'Post-retirement income planning',
         'Healthcare cost planning'
       ],
-      details: 'Plan for a comfortable retirement with our comprehensive Retirement Goals service. We calculate your required corpus considering inflation, lifestyle, and healthcare needs.'
+      details: 'Plan for a comfortable retirement with our comprehensive Retirement Planning service. We calculate your required corpus considering inflation, lifestyle, and healthcare needs.'
     },
     {
       ...services[4],

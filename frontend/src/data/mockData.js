@@ -135,7 +135,7 @@ export const services = [
   },
   {
     id: 4,
-    title: "Retirement Goals",
+    title: "Retirement Planning",
     description: "Plan for a comfortable retirement with strategies that ensure financial independence.",
     icon: "Sunset",
     color: "from-orange-500 to-red-500",
@@ -146,7 +146,7 @@ export const services = [
       "Post-retirement income planning",
       "Healthcare cost planning"
     ],
-    details: "Plan for a comfortable retirement with our comprehensive Retirement Goals service. We calculate your required corpus considering inflation, lifestyle, and healthcare needs to ensure you maintain your standard of living."
+    details: "Plan for a comfortable retirement with our comprehensive Retirement Planning service. We calculate your required corpus considering inflation, lifestyle, and healthcare needs to ensure you maintain your standard of living."
   },
   {
     id: 5,
@@ -211,7 +211,7 @@ export const calculators = [
   },
   {
     id: 5,
-    title: "Emergency Planning",
+    title: "Emergency Fund Builder",
     description: "Set 6-12 months of expenses for emergency fund with high liquidity.",
     icon: "AlertTriangle",
     features: ["Fund Size: Set 6–12 months of expenses", "Access: Keep liquidity high and risk low", "Peace of Mind: Be prepared for any surprise"]

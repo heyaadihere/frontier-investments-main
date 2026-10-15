@@ -39,7 +39,7 @@ const FinancialPlanningPage = () => {
               <Calculator className="w-8 h-8 text-white" />
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-              Financial Planning Calculators
+              Retirement Planner
             </h1>
             <p className="text-lg text-white/70 max-w-3xl mx-auto">
               Assess your finances and plan for goals like retirement or education with personalized clarity.

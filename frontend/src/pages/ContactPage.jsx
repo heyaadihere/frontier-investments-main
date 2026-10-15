@@ -157,7 +157,7 @@ const ContactPage = () => {
                       <option value="wealth-builder">Specialised Investment Services</option>
                       <option value="goal-planner">Goal Planner</option>
                       <option value="insurance">Insurance Plans</option>
-                      <option value="retirement">Retirement Goals</option>
+                      <option value="retirement">Retirement Planning</option>
                       <option value="tax">Tax Optimization</option>
                       <option value="nri">NRI Connect</option>
                     </select>

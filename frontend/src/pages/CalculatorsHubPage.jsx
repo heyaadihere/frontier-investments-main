@@ -64,7 +64,7 @@ const CalculatorsHubPage = () => {
     },
     {
       icon: Shield,
-      title: 'Emergency Fund',
+      title: 'Emergency Fund Builder',
       description: 'Build your financial safety net. Be prepared for life\'s unexpected moments!',
       link: '/calculators/emergency',
       tools: ['3-12 Months Coverage', 'Progress Tracker', 'Investment Tips'],
@@ -148,12 +148,12 @@ const CalculatorsHubPage = () => {
               to="/calculators/financial-planning"
               className="bg-gradient-to-r from-blue-500/10 to-cyan-500/10 backdrop-blur-xl rounded-2xl p-8 border border-blue-500/30 hover:border-blue-500/50 transition-all"
             >
-              <h3 className="text-2xl font-bold text-white mb-3">Financial Planning Tools</h3>
+              <h3 className="text-2xl font-bold text-white mb-3">Retirement Planner</h3>
               <p className="text-white/70 mb-4">
                 Advanced tools for retirement planning, portfolio analysis, and long-term investment strategies.
               </p>
               <div className="flex items-center text-blue-400">
-                <span>Explore Financial Tools</span>
+                <span>Explore Retirement Planner</span>
                 <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
